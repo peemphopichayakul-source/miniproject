@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leon S. Kennedy</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <!--nav-bar-->
+    <nav class ="navbar">
+        <div class="navbar__container">
+            <a href="#" id="navbar__logo">MUK</a>
+            <div class="navbar__toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <ul class = "navbar__menu">
+                <li class="navbar__items">
+                    <a href="#home" class="navbar__links" id="home-page">Home</a>
+                </li>
+                <li class="navbar__items">
+                    <a href="#about" class="navbar__links" id="about-page">About me</a>
+                </li>
+                <li class="navbar__items">
+                    <a href="#gallery" class="navbar__links" id="gallery-page">Gallery</a>
+                </li>
+                <li class="navbar__btn">
+                      <a href="#contact" class="button" id="contact-page">CONTACT ME</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!--Hero Section-->
+    <!-- Hero Section -->
+<section class="hero" id="home" style="background:url('bg3.jpg') center/cover no-repeat;">
+  <div class="hero__container">
+    <h1 class="hero__heading">My girlfriend <span>MUK</span></h1>
+    <p class=" ">Let me introduce myself</p>
+    <button class="main__btn" id="explore-btn">introduce</button>
+  </div>
+</section>
+
+<!-- Explore Modal -->
+<div id="explore-modal" class="modal">
+  <span class="close" onclick="closeExplore()">&times;</span>
+  <img class="modal-content" id="explore-img">
+  <div id="explore-caption"></div>
+</div>
+
+       
+    <!--AboutMe Section-->
+        <div class="main" id="about">
+            <div class="main__container">
+
+                <div class="main__img--container">
+                    <div class="main__img--card">
+                        <img src="129878.jpg" alt="">
+                    </div>
+                    
+                </div>
+
+
+                <div class="main__content">
+                    <h1>Who is she?</h1>
+                    <h2>She is Natthida Thongdee</h2>
+                    <p>I'm Peem girlfriend and a first-year nursing student at Srinakarinwirot University</p>
+                    <button class="main__btn"><a href="info.html">INFO</a></button>
+                </div>
+
+
+            </div>
+        </div>
+
+        <!--Gallery Section-->
+        <!-- Gallery -->
+<section class="gallery" style="background:url('bg2.jpg') center/cover no-repeat;"id="gallery">
+  <h1>Gallery</h1>
+  <div class="gallery__wrapper">
+    <div class="gallery__card" onclick="openModal('n.jpg','Nurse')">
+      <p>Nurse</p><img src="n.jpg" alt="">
+    </div>
+    <div class="gallery__card" onclick="openModal('t.jpg','Keep smiling')">
+      <p>Keep smiling</p><img src="t.jpg" alt="">
+    </div>
+    <div class="gallery__card" onclick="openModal('so.jpg','Work mode')">
+      <p>Work mode</p><img src="so.jpg" alt="">
+    </div>
+    <div class="gallery__card" onclick="openModal('sl.jpg','Sleep')">
+      <p>Sleep</p><img src="sl.jpg" alt="">
+    </div>
+  </div>
+  <button class="main__btn"><a href="gal.html">More photo</a></button>
+</section>
+
+<!-- Modal (Pop-up Card) -->
+<div id="modal" class="modal">
+  <span class="close" onclick="closeModal()">&times;</span>
+  <img class="modal-content" id="modal-img">
+  <div id="caption"></div>
+</div>
+  
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+  <h1>Contact Me</h1>
+  <div class="contact__icons">
+    <a href="https://www.facebook.com/phopichayakul" class="contact__icon">Facebook</a>
+    <a href="https://www.instagram.com/iamphopiii/" class="contact__icon">Instagram</a>
+
+  </div>
+</section>
+<div class="footer__container">
+            <p>Created by Peem Phopichayakul</p>
+        </div>
+    </body>
+    </html>
+
+    
